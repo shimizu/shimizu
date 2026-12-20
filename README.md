@@ -38,6 +38,7 @@
 | Project | Description | Category |
 | :--- | :--- | :--- |
 | **[FRED Credit Stress Monitor](https://shimizu.github.io/FRED-credit-stress-monitor/)** | FRED指標から信用リスクを可視化するダッシュボード | `Dashboard` |
+| **[Energy Monitor](https://shimizu.github.io/energy-monitor/)** | ウランを含むエネルギー価格と需給を可視化するダッシュボード | `Dashboard` |
 | **[e-Stat Web AI Agent](https://shimizu.github.io/e-Stat-Web-AI-Agent/)** | AIがe-Statからデータを取得・分析するブラウザアプリ | `AI Agent` |
 | **[AI Discussion Arena](https://shimizu.github.io/ai-discussion-arena/)** | AIエージェント同士が資料やデータを元に議論するツール | `AI Agent` |
 
